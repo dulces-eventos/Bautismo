@@ -164,7 +164,7 @@ body.lock .rays{animation-play-state:paused}
   <div class="win rv ro d2"><img class="g" alt="Alma Irina"></div>
   <h1 class="name sc rv rf d3">Alma Irina</h1>
   <div class="orn rv d3">✦ ✦ ✦</div>
-  <p class="date rv d3">Sábado · 12 de diciembre · 2026</p>
+  <p class="date rv d3">Sábado · 19 de diciembre · 2026</p>
   <p class="hint rv d3">desliza ↓</p>
 </section>
 
@@ -266,7 +266,7 @@ document.getElementById('open').addEventListener('click',function(){
  gate.classList.add('open');startMusic();flash();boost=1;burst(W/2,H/2,12);
  setTimeout(function(){gate.classList.add('gone');document.body.classList.remove('lock');reveal()},4000)});
 function reveal(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}
-var target=new Date('2026-12-12T17:00:00-03:00').getTime();
+var target=new Date('2026-12-19T17:00:00-03:00').getTime();
 function ring(id,f){document.getElementById(id).style.strokeDashoffset=214*(1-Math.min(1,f))}
 function tick(){var d=Math.max(0,target-Date.now()),f=function(n){return String(n).padStart(2,'0')},D=Math.floor(d/864e5),Hh=Math.floor(d/36e5)%24,M=Math.floor(d/6e4)%60,S=Math.floor(d/1e3)%60;
  document.getElementById('dd').textContent=D;document.getElementById('hh').textContent=f(Hh);document.getElementById('mm').textContent=f(M);document.getElementById('ss').textContent=f(S);
